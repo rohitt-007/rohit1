@@ -1,0 +1,284 @@
+<!-- Connection starts -->
+<link href="css/style.css" rel="stylesheet" />
+
+<!-- Connection ends -->
+
+<!-- Header starts -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KishoRadhika Child Care Clinic — Home</title>
+
+  <!-- Font (optional) -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  
+  <!-- Your stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container">
+      <!-- Replace logo.png with your file. If you don’t want a logo, remove the <img>. -->
+      <a class="brand" href="index.html" aria-label="Clinic home">
+        <img src="logo.png" alt="Clinic Logo" onerror="this.style.display='none'">
+        <span class="brand-text">
+          <span class="brand-title">KishorRadhika</span><br>
+          <span class="brand-sub">Child Care Clinic</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+
+      <nav class="nav">
+        <!-- Put class="active" on the current page -->
+        <a href="index.html" >Home</a>
+        <a href="services.html" class="active">Services</a>
+        <a href="contactus.html">Contact Us</a>
+        <a href="aboutus.html" >About Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Page content -->
+  <main class="container">
+    <h1>Page content…</h1>
+  </main>
+
+  <script>
+
+
+    // Mobile menu toggle
+    const btn = document.querySelector('.nav-toggle');
+    const nav = document.querySelector('.nav');
+    if (btn) btn.addEventListener('click', () => {
+      const open = nav.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  </script>
+</body>
+</html>
+
+<!-- Header Ends -->
+
+
+
+
+
+<!-- Services Start -->
+
+<script src="js/services.js" defer></script>
+
+
+<section id="services" class="services-wrap container">
+  <div class="svc-head">
+    <h2 class="section-title">Services We Offer</h2>
+    <div class="title-underline"></div>
+  </div>
+
+  <div class="svc-grid">
+    <!-- Card 1 -->
+    <article class="svc-card" data-service="routine-blood">
+      <div class="svc-icon"><i class="fa-solid fa-vials"></i></div>
+      <h3>Routine Blood Investigations</h3>
+      <p>Baseline tests for general health, infections, anemia & more.</p>
+      <button class="svc-btn" data-open="routine-blood">Learn more</button>
+    </article>
+
+    <!-- Card 2 -->
+    <article class="svc-card" data-service="neonatal">
+      <div class="svc-icon"><i class="fa-solid fa-dna"></i></div>
+      <h3>Neonatal Screening & Genetic Testing</h3>
+      <p>Early detection of metabolic and genetic conditions in newborns.</p>
+      <button class="svc-btn" data-open="neonatal">Learn more</button>
+    </article>
+
+    <!-- Card 3 -->
+    <article class="svc-card" data-service="growth">
+      <div class="svc-icon"><i class="fa-solid fa-chart-line"></i></div>
+      <h3>Growth Monitoring</h3>
+      <p>Regular tracking of weight, height, and head-circumference.</p>
+      <button class="svc-btn" data-open="growth">Learn more</button>
+    </article>
+
+    <!-- Card 4 -->
+    <article class="svc-card" data-service="developmental">
+      <div class="svc-icon"><i class="fa-solid fa-child"></i></div>
+      <h3>Developmental Assessment</h3>
+      <p>Milestone evaluation and early guidance for parents.</p>
+      <button class="svc-btn" data-open="developmental">Learn more</button>
+    </article>
+
+    <!-- Card 5 -->
+    <article class="svc-card" data-service="vaccination">
+      <div class="svc-icon"><i class="fa-solid fa-syringe"></i></div>
+      <h3>All Kinds of Vaccination</h3>
+      <p>WHO-recommended immunizations for infants, children & teens.</p>
+      <button class="svc-btn" data-open="vaccination">Learn more</button>
+    </article>
+
+    <!-- Card 6 -->
+    <article class="svc-card" data-service="opd">
+      <div class="svc-icon"><i class="fa-solid fa-stethoscope"></i></div>
+      <h3>OPD Services</h3>
+      <p>Same-day consultations for common pediatric concerns.</p>
+      <button class="svc-btn" data-open="opd">Learn more</button>
+    </article>
+
+    <!-- Card 7 -->
+    <article class="svc-card" data-service="emergency">
+      <div class="svc-icon"><i class="fa-solid fa-kit-medical"></i></div>
+      <h3>Emergency Services</h3>
+      <p>Prompt first-aid and stabilization for urgent conditions.</p>
+      <button class="svc-btn" data-open="emergency">Learn more</button>
+    </article>
+
+    <!-- Card 8 -->
+    <article class="svc-card" data-service="outdoor">
+      <div class="svc-icon"><i class="fa-solid fa-house-medical"></i></div>
+      <h3>Outdoor Checkup</h3>
+      <p>On-site school/creche health checks and vaccination drives.</p>
+      <button class="svc-btn" data-open="outdoor">Learn more</button>
+    </article>
+  </div>
+</section>
+
+<!-- Modal (shared for all cards) -->
+<div id="svc-modal" class="svc-modal" aria-hidden="true" role="dialog" aria-labelledby="svc-title" aria-modal="true">
+  <div class="svc-dialog" role="document">
+    <button class="svc-close" aria-label="Close modal">&times;</button>
+    <h3 id="svc-title"></h3>
+    <p id="svc-blurb" class="svc-blurb"></p>
+    <ul id="svc-points" class="svc-points"></ul>
+    <a class="svc-cta" href="contactus.html#contactForm">Book an appointment</a>
+  </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+<!-- Services End -->
+
+
+  <!-- WhatsApp floating button -->
+  <a class="wa-fab" href="https://wa.me/918595025306?text=Hi%20Doctor%2C%20I%20want%20to%20book%20an%20appointment" target="_blank" aria-label="WhatsApp us">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+
+<!-- Footer starts -->
+
+<!-- Footer -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+
+
+<footer class="site-footer">
+  <!-- angled top edge -->
+  <div class="footer-cut"></div>
+
+  <div class="container footer-grid">
+    <!-- Column 1: About / Logo -->
+    <section class="footer-col">
+      <div class="footer-brand">
+        <img src="footer-logo.png" alt="Clinic Logo" onerror="this.style.display='none'">
+        <h3 class="brand-lockup">
+          <span class="brand-1">DR. Nutan Sharma</span><br>
+          <span class="brand-2"> CHILD</span><br>
+          <span class="brand-3">CARE CLINIC</span>
+        </h3>
+      </div>
+
+      <p class="footer-copy">
+        Welcome to kishoradhika child care clinic. Our Paediatrics Clinic is dedicated to providing comprehensive, compassionate and family-centered healthcare for children from birth through adolescence. 
+        We focus on promoting healthy growth and development, preventing illness through vaccinations and regular check-ups and managing both acute and chronic childhood conditions. 
+        With a child-friendly environment and experienced paediatrician, we strive to ensure that every child feels comfortable and cared for, while supporting parents with guidance at every stage of their child’s journey.
+      </p>
+
+      <div class="footer-social">
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+      </div>
+    </section>
+
+    <!-- Column 2: Address -->
+    <section class="footer-col">
+      <h3 class="footer-title">Address</h3>
+      <div class="footer-divider"></div>
+
+      <div class="footer-line">
+        <i class="fa-solid fa-location-dot"></i>
+        <p>Near J.K. hotel, M.G. Road, Aurangabad, (Bihar)</p>
+      </div>
+
+      <div class="footer-line">
+        <i class="fa-solid fa-phone"></i>
+        <a href="tel:+918261900542">+91 85950  25306</a>
+      </div>
+
+      <div class="footer-line">
+        <i class="fa-solid fa-envelope"></i>
+        <a href="mailto:drkale@gmail.com">Kishoradhikachildcare@gmail.com</a>
+      </div>
+    </section>
+
+    <!-- Column 3: How to reach + map -->
+    <section class="footer-col">
+      <h3 class="footer-title">How To Reach</h3>
+      <div class="footer-divider"></div>
+      <div class="map-wrap">
+        <!-- Replace the src with your Google Map embed -->
+        <iframe
+          title="Clinic Map"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d927559.1952151519!2d83.15255577812502!3d24.751652100000005!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x398cfd0052422e95%3A0xcdfdc0e8412ca574!2z4KSV4KS_4KS24KWL4KSw4KS-4KSn4KS_4KSV4KS-IOCkmuCkvuCkh-CksuCljeCkoSDgpJXgpYfgpK_gpLAg4KSV4KWN4KSy4KS_4KSo4KS_4KSVICjgpKHgpYkg4KSo4KWC4KSk4KSoIOCktuCksOCljeCkruCkvik!5e0!3m2!1sen!2sin!4v1759227292114!5m2!1sen!2sin" width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </section>
+  </div>
+
+  <!-- Clinic time row -->
+  <div class="footer-hours">
+    <div class="container hours-grid">
+      <div class="hour"><i class="fa-regular fa-clock"></i> Monday · 9:30 AM–2:30 PM, 6:30–10 PM</div>
+      <div class="hour"><i class="fa-regular fa-clock"></i> Tuesday · 9 AM–2:30 PM, 6:30–10 PM</div>
+      <div class="hour"><i class="fa-regular fa-clock"></i> Wednesday · 9 AM–2:30 PM, 6:30–9:40 PM</div>
+      <div class="hour"><i class="fa-regular fa-clock"></i> Thursday · 9 AM–2:30 PM, 6:30–10 PM</div>
+      <div class="hour"><i class="fa-regular fa-clock"></i> Friday · 9 AM–2:30 PM, 6:30–10 PM</div>
+      <div class="hour"><i class="fa-regular fa-clock"></i> Saturday · 9 AM–2:30 PM, 6:30–10 PM</div>
+      <div class="hour"><i class="fa-regular fa-clock"></i> Sunday · 10:30 AM–1:30 PM, 7–9 PM</div>
+    </div>
+  </div>
+
+  <!-- Copyright bar -->
+  <div class="footer-bottom">
+    <div class="container bottom-row">
+      <div>Copyright © <span id="yr1"></span>–<span id="yr2"></span>Kishoradhikachildcare</div>
+      <a href="privacy.html">Privacy Policy</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // auto year range like “2025–26”
+  const d = new Date(), y = d.getFullYear();
+  document.getElementById('yr1').textContent = y;
+  document.getElementById('yr2').textContent = String((y + 1) % 100).padStart(2,'0');
+</script>
+
+
+
+<!-- Footer ends -->
