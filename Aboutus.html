@@ -1,56 +1,23 @@
-<!-- Connection starts -->
-<link href="css/style.css" rel="stylesheet" />
-
-<!-- Connection ends -->
-
-<!-- Header starts -->
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>KishoRadhika Child Care Clinic — Home</title>
-
-  <!-- Font (optional) -->
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
-
-  <!-- Your stylesheet -->
-  <link rel="stylesheet" href="styles.css" />
-</head>
-<body>
-
-
-  
-
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>KishorRadhika — About Us</title>
+  <title>KishorRadhika - About Us</title>
+  <meta name="description" content="Meet Dr. Nutan Sharma and learn about pediatric care, vaccination support, growth monitoring and child-friendly OPD services at KishorRadhika Child Care Clinic." />
 
   <!-- Fonts & Icons -->
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
 
-  <!-- Your main site stylesheet -->
-  <link rel="stylesheet" href="css/style.css" />
-  <!-- About page additions -->
-  <link rel="stylesheet" href="css/about.css" />
-
-  <!-- Auto-scroll helper (tiny) -->
+  <link rel="stylesheet" href="css/style.css?v=7" />
   <script src="js/about.js" defer></script>
 </head>
 <body>
-  <!-- Header (reuse your working header) -->
-  
-  <!-- Header -->
   <header class="site-header">
     <div class="container">
-      <!-- Replace logo.png with your file. If you don’t want a logo, remove the <img>. -->
       <a class="brand" href="index.html" aria-label="Clinic home">
-        <img src="logo.png" alt="Clinic Logo" onerror="this.style.display='none'">
+        <img src="assets/logo.png" alt="KishorRadhika Child Care Clinic logo" onerror="this.style.display='none'">
         <span class="brand-text">
           <span class="brand-title">KishorRadhika</span><br>
           <span class="brand-sub">Child Care Clinic</span>
@@ -62,7 +29,6 @@
       </button>
 
       <nav class="nav">
-        <!-- Put class="active" on the current page -->
         <a href="index.html" >Home</a>
         <a href="services.html">Services</a>
         <a href="contactus.html">Contact Us</a>
@@ -70,18 +36,13 @@
       </nav>
     </div>
   </header>
-</body>
-</html>
-
-<!-- Header End -->
 
 
   <main class="container about-page">
     <!-- Hero -->
     <section class="about-hero">
       <div class="about-photo">
-        <!-- replace doctor.jpg with your image -->
-        <img src="assets/doctor.jpg" alt="Clinic Doctor" />
+        <img src="assets/doctor.jpg" alt="Dr. Nutan Sharma" />
       </div>
       <div class="about-copy">
         <h1 class="section-title">About Dr. <span class="brand">Nutan Sharma</span></h1>
@@ -90,7 +51,7 @@
           Dr. Nutan Sharma is a caring pediatrician dedicated to delivering compassionate,
           family-centered care for newborns, infants and children. The clinic focuses on
           preventive health, growth and development, and evidence-based treatment for common
-          childhood illnesses—ensuring every little one feels safe, heard and healthy.
+          childhood illnesses, ensuring every little one feels safe, heard and healthy.
         </p>
 
         <div class="about-facts">
@@ -141,9 +102,7 @@
       <div class="marquee" data-speed="36">
         <div class="track">
           <!-- duplicate set handled in JS for seamless loop -->
-          <div class="pill"><i class="fa-solid fa-award"></i> Rajiv Gandhi National Unity Award</div>
           <div class="pill"><i class="fa-solid fa-trophy"></i> India International Gold Award</div>
-          <div class="pill"><i class="fa-solid fa-medal"></i> Padma Shri</div>
           <div class="pill"><i class="fa-solid fa-ribbon"></i> B. C. Roy National Award</div>
           <div class="pill"><i class="fa-solid fa-star"></i> Lifelong Service Recognition</div>
           <div class="pill"><i class="fa-solid fa-people-group"></i> Community Health Outreach</div>
@@ -183,44 +142,23 @@
     </section>
   </main>
 
-  <!-- Your existing footer goes here -->
-  <!-- … -->
-
-  <script>
-    // mobile menu toggle (same as other pages)
-    const btn = document.querySelector('.nav-toggle');
-    const nav = document.querySelector('.nav');
-    if (btn) btn.addEventListener('click', () => {
-      const open = nav.classList.toggle('open');
-      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-    });
-  </script>
-</body>
-</html>
+  <a class="call-fab" href="tel:+917061500001" aria-label="Call clinic">
+    <i class="fa-solid fa-phone"></i>
+  </a>
 
   <!-- WhatsApp floating button -->
-  <a class="wa-fab" href="https://wa.me/918595025306?text=Hi%20Doctor%2C%20I%20want%20to%20book%20an%20appointment" target="_blank" aria-label="WhatsApp us">
+  <a class="wa-fab" href="https://wa.me/917061500001?text=Hi%20Doctor%2C%20I%20want%20to%20book%20an%20appointment" target="_blank" aria-label="WhatsApp us">
     <i class="fa-brands fa-whatsapp"></i>
   </a>
 
-
-
-
-<!-- Footer starts -->
-
-<!-- Footer -->
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
-
-
 <footer class="site-footer">
-  <!-- angled top edge -->
   <div class="footer-cut"></div>
 
   <div class="container footer-grid">
     <!-- Column 1: About / Logo -->
     <section class="footer-col">
       <div class="footer-brand">
-        <img src="footer-logo.png" alt="Clinic Logo" onerror="this.style.display='none'">
+        <img src="assets/logo.png" alt="KishorRadhika Child Care Clinic logo" onerror="this.style.display='none'">
         <h3 class="brand-lockup">
           <span class="brand-1">DR. Nutan Sharma</span><br>
           <span class="brand-2"> CHILD</span><br>
@@ -253,12 +191,12 @@
 
       <div class="footer-line">
         <i class="fa-solid fa-phone"></i>
-        <a href="tel:+918261900542">+91 85950  25306</a>
+        <a href="tel:+917061500001">+91 70615 00001</a>
       </div>
 
       <div class="footer-line">
         <i class="fa-solid fa-envelope"></i>
-        <a href="mailto:drkale@gmail.com">Kishoradhikachildcare@gmail.com</a>
+        <a href="mailto:kishoradhikachildcare@gmail.com">kishoradhikachildcare@gmail.com</a>
       </div>
     </section>
 
@@ -292,19 +230,12 @@
   <!-- Copyright bar -->
   <div class="footer-bottom">
     <div class="container bottom-row">
-      <div>Copyright © <span id="yr1"></span>–<span id="yr2"></span>Kishoradhikachildcare</div>
+      <div>Copyright © <span data-year></span> KishorRadhika Child Care Clinic</div>
       <a href="privacy.html">Privacy Policy</a>
     </div>
   </div>
 </footer>
 
-<script>
-  // auto year range like “2025–26”
-  const d = new Date(), y = d.getFullYear();
-  document.getElementById('yr1').textContent = y;
-  document.getElementById('yr2').textContent = String((y + 1) % 100).padStart(2,'0');
-</script>
-
-
-
-<!-- Footer ends -->
+  <script src="js/site.js" defer></script>
+</body>
+</html>

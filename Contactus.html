@@ -3,25 +3,19 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>KishorRadhika Child Care Clinic — Contact Us</title>
+  <title>Contact KishorRadhika Child Care Clinic</title>
+  <meta name="description" content="Contact KishorRadhika Child Care Clinic in Aurangabad, Bihar for pediatric appointments, vaccination and child care consultations." />
 
-  <!-- Fonts & Icons -->
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
-
-  <!-- Site CSS (single source) -->
-  <link rel="stylesheet" href="css/style.css" />
-
-  <!-- Contact form JS (runs after parse) -->
-  <script src="js/contact.js" defer></script>
+  <link rel="stylesheet" href="css/style.css?v=7" />
+  <script src="js/contact.js?v=3" defer></script>
 </head>
 <body>
-
-  <!-- Header -->
   <header class="site-header">
     <div class="container">
       <a class="brand" href="index.html" aria-label="Clinic home">
-        <img src="logo.png" alt="Clinic Logo" onerror="this.style.display='none'">
+        <img src="assets/logo.png" alt="KishorRadhika Child Care Clinic logo" onerror="this.style.display='none'">
         <span class="brand-text">
           <span class="brand-title">KishorRadhika</span><br>
           <span class="brand-sub">Child Care Clinic</span>
@@ -41,199 +35,184 @@
     </div>
   </header>
 
-  <!-- Page -->
   <main class="container contact-page">
     <h1 class="section-title">Contact Us</h1>
     <div class="title-underline"></div>
 
     <section class="contact-grid">
-      <!-- Left: info -->
       <aside class="contact-card contact-info">
         <h2 class="h6 muted">Get In Touch</h2>
         <hr class="thin" />
 
         <div class="info-line">
           <i class="fa-solid fa-location-dot"></i>
-          <p>Near J.K. hotel, M.G. Road, Aurangabad, (Bihar)</p>
+          <p>Near J.K. hotel, M.G. Road, Aurangabad, Bihar</p>
         </div>
 
         <div class="info-line">
           <i class="fa-solid fa-phone"></i>
-          <p>Dr. Nutan Sharma – <a href="tel:+918595025306">+91 85950 25306</a></p>
+          <p>Dr. Nutan Sharma - <a href="tel:+917061500001">+91 70615 00001</a></p>
         </div>
 
         <div class="info-line">
           <i class="fa-solid fa-envelope"></i>
-          <p><a href="mailto:Kishoradhikachildcare@gmail.com">Kishoradhikachildcare@gmail.com</a></p>
+          <p><a href="mailto:kishoradhikachildcare@gmail.com">kishoradhikachildcare@gmail.com</a></p>
         </div>
 
         <h2 class="h6 muted" style="margin-top:18px;">Find Us</h2>
         <hr class="thin" />
         <div class="map-wrap small">
           <iframe
-            title="Clinic Map (small)"
+            title="Clinic Map"
             src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d927559.1952151519!2d83.15255577812502!3d24.751652100000005!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x398cfd0052422e95%3A0xcdfdc0e8412ca574!2z4KSV4KS_4KS24KWL4KSw4KS-4KSn4KS_4KSV4KS-IOCkmuCkvuCkh-CksuCljeCkoSDgpJXgpYfgpK_gpLAg4KSV4KWN4KSy4KS_4KSo4KS_4KSVICjgpKHgpYkg4KSo4KWC4KSk4KSoIOCktuCksOCljeCkruCkvik!5e0!3m2!1sen!2sin!4v1759227292114!5m2!1sen!2sin"
             loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen>
           </iframe>
         </div>
 
-        <h2 class="h6 muted" style="margin-top:18px;">Follow Us</h2>
+        <h2 class="h6 muted" style="margin-top:18px;">Quick Appointment</h2>
+        <div class="contact-actions">
+          <a class="btn-secondary" href="tel:+917061500001"><i class="fa-solid fa-phone"></i> Call</a>
+          <a class="btn-secondary" href="https://wa.me/917061500001?text=Hi%20Doctor%2C%20I%20want%20to%20book%20an%20appointment" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+        </div>
+      </aside>
+
+      <section class="contact-card contact-form">
+        <div class="form-kicker"><i class="fa-solid fa-calendar-check"></i> Appointment enquiry</div>
+        <h2 class="form-title">Tell us about your child</h2>
+        <p class="appointment-note">We usually call back to confirm the visit.</p>
+
+        <form id="contactForm" novalidate>
+          <input type="text" name="company" id="hp_company" autocomplete="off" tabindex="-1" aria-hidden="true" class="hp-field" />
+
+          <div class="form-row">
+            <div class="field-group">
+              <label for="name">Parent Name <span class="req">*</span></label>
+              <input id="name" name="name" type="text" required autocomplete="name" placeholder="Your full name" />
+            </div>
+
+            <div class="field-group">
+              <label for="phone">Contact Number <span class="req">*</span></label>
+              <input id="phone" name="phone" type="tel" required inputmode="tel" autocomplete="tel" placeholder="70615 00001" />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field-group">
+              <label for="childAge">Child Age</label>
+              <input id="childAge" name="childAge" type="text" placeholder="Example: 8 months" />
+            </div>
+
+            <div class="field-group">
+              <label for="service">Need Help With</label>
+              <select id="service" name="service">
+                <option value="">Select a service</option>
+                <option>OPD consultation</option>
+                <option>Vaccination</option>
+                <option>Newborn care</option>
+                <option>Growth & development</option>
+                <option>Emergency first-aid</option>
+                <option>Other concern</option>
+              </select>
+            </div>
+          </div>
+
+          <label for="preferredTime">Preferred Callback Time</label>
+          <select id="preferredTime" name="preferredTime">
+            <option value="">Any suitable time</option>
+            <option>Morning</option>
+            <option>Afternoon</option>
+            <option>Evening</option>
+          </select>
+
+          <label for="message">Comment or Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Symptoms, vaccination name, or anything you want the doctor to know"></textarea>
+
+          <button type="submit" class="btn-primary form-submit">
+            <i class="fa-solid fa-paper-plane"></i>
+            <span>Send Enquiry</span>
+          </button>
+          <p id="formMsg" class="form-msg" role="alert" aria-live="polite"></p>
+        </form>
+      </section>
+    </section>
+  </main>
+
+  <a class="call-fab" href="tel:+917061500001" aria-label="Call clinic">
+    <i class="fa-solid fa-phone"></i>
+  </a>
+
+  <a class="wa-fab" href="https://wa.me/917061500001?text=Hi%20Doctor%2C%20I%20want%20to%20book%20an%20appointment" target="_blank" rel="noopener" aria-label="WhatsApp us">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <footer class="site-footer">
+    <div class="footer-cut"></div>
+    <div class="container footer-grid">
+      <section class="footer-col">
+        <div class="footer-brand">
+          <img src="assets/logo.png" alt="KishorRadhika Child Care Clinic logo" onerror="this.style.display='none'">
+          <h3 class="brand-lockup">
+            <span class="brand-1">DR. Nutan Sharma</span><br>
+            <span class="brand-2">CHILD</span><br>
+            <span class="brand-3">CARE CLINIC</span>
+          </h3>
+        </div>
+        <p class="footer-copy">
+          Welcome to KishorRadhika Child Care Clinic. We focus on healthy growth and development, preventive care, vaccinations and clear parent guidance.
+        </p>
         <div class="footer-social">
           <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
           <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
           <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
         </div>
-      </aside>
-
-      <!-- Right: form -->
-      <section class="contact-card contact-form">
-        <h3 class="form-title">Send Us a Message</h3>
-        <p class="appointment-note">Sunday by Appointment Only</p>
-
-        <form id="contactForm" novalidate>
-          <!-- Honeypot -->
-          <input type="text" name="company" id="hp_company" autocomplete="off" tabindex="-1" aria-hidden="true" class="hp-field" />
-
-          <label for="name">Name <span class="req">*</span></label>
-          <input id="name" name="name" type="text" required placeholder="Your full name" />
-
-          <label for="phone">Contact Number <span class="req">*</span></label>
-          <input id="phone" name="phone" type="tel" required placeholder="+91-XXXXXXXXXX" />
-
-          <label for="message">Comment or Message</label>
-          <textarea id="message" name="message" rows="5" placeholder="How can we help?"></textarea>
-
-          <button type="submit" class="btn-primary">Submit</button>
-          <p id="formMsg" class="form-msg" role="alert" aria-live="polite"></p>
-        </form>
       </section>
-    </section>
 
-    
+      <section class="footer-col">
+        <h3 class="footer-title">Address</h3>
+        <div class="footer-divider"></div>
+        <div class="footer-line">
+          <i class="fa-solid fa-location-dot"></i>
+          <p>Near J.K. hotel, M.G. Road, Aurangabad, Bihar</p>
+        </div>
+        <div class="footer-line">
+          <i class="fa-solid fa-phone"></i>
+          <a href="tel:+917061500001">+91 70615 00001</a>
+        </div>
+        <div class="footer-line">
+          <i class="fa-solid fa-envelope"></i>
+          <a href="mailto:kishoradhikachildcare@gmail.com">kishoradhikachildcare@gmail.com</a>
+        </div>
+      </section>
 
-  <!-- Footer (unchanged from your working version) -->
-  <!-- … your footer markup here … -->
+      <section class="footer-col">
+        <h3 class="footer-title">How To Reach</h3>
+        <div class="footer-divider"></div>
+        <div class="map-wrap">
+          <iframe title="Clinic Map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d927559.1952151519!2d83.15255577812502!3d24.751652100000005!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x398cfd0052422e95%3A0xcdfdc0e8412ca574!2z4KSV4KS_4KS24KWL4KSw4KS-4KSn4KS_4KSV4KS-IOCkmuCkvuCkh-CksuCljeCkoSDgpJXgpYfgpK_gpLAg4KSV4KWN4KSy4KS_4KSo4KS_4KSVICjgpKHgpYkg4KSo4KWC4KSk4KSoIOCktuCksOCljeCkruCkvik!5e0!3m2!1sen!2sin!4v1759227292114!5m2!1sen!2sin" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+      </section>
+    </div>
 
-  <!-- Small helper for mobile menu -->
-  <script>
-    const btn = document.querySelector('.nav-toggle');
-    const nav = document.querySelector('.nav');
-    if (btn) btn.addEventListener('click', () => {
-      const open = nav.classList.toggle('open');
-      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-    });
-  </script>
+    <div class="footer-hours">
+      <div class="container hours-grid">
+        <div class="hour"><i class="fa-regular fa-clock"></i> Monday: 9:30 AM-2:30 PM, 6:30-10 PM</div>
+        <div class="hour"><i class="fa-regular fa-clock"></i> Tuesday: 9 AM-2:30 PM, 6:30-10 PM</div>
+        <div class="hour"><i class="fa-regular fa-clock"></i> Wednesday: 9 AM-2:30 PM, 6:30-9:40 PM</div>
+        <div class="hour"><i class="fa-regular fa-clock"></i> Thursday: 9 AM-2:30 PM, 6:30-10 PM</div>
+        <div class="hour"><i class="fa-regular fa-clock"></i> Friday: 9 AM-2:30 PM, 6:30-10 PM</div>
+        <div class="hour"><i class="fa-regular fa-clock"></i> Saturday: 9 AM-2:30 PM, 6:30-10 PM</div>
+        <div class="hour"><i class="fa-regular fa-clock"></i> Sunday: 10:30 AM-1:30 PM, 7-9 PM</div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container bottom-row">
+        <div>Copyright © <span data-year></span> KishorRadhika Child Care Clinic</div>
+        <a href="privacy.html">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/site.js" defer></script>
 </body>
 </html>
-
-<!-- Body ends -->
-
-  <!-- WhatsApp floating button -->
-  <a class="wa-fab" href="https://wa.me/918595025306?text=Hi%20Doctor%2C%20I%20want%20to%20book%20an%20appointment" target="_blank" aria-label="WhatsApp us">
-    <i class="fa-brands fa-whatsapp"></i>
-  </a>
-
-<!-- Footer starts -->
-
-<!-- Footer -->
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
-
-
-
-
-<footer class="site-footer">
-  <!-- angled top edge -->
-  <div class="footer-cut"></div>
-
-  <div class="container footer-grid">
-    <!-- Column 1: About / Logo -->
-    <section class="footer-col">
-      <div class="footer-brand">
-        <img src="footer-logo.png" alt="Clinic Logo" onerror="this.style.display='none'">
-        <h3 class="brand-lockup">
-          <span class="brand-1">DR. Nutan Sharma</span><br>
-          <span class="brand-2"> CHILD</span><br>
-          <span class="brand-3">CARE CLINIC</span>
-        </h3>
-      </div>
-
-      <p class="footer-copy">
-        Welcome to kishoradhika child care clinic. Our Paediatrics Clinic is dedicated to providing comprehensive, compassionate and family-centered healthcare for children from birth through adolescence. 
-        We focus on promoting healthy growth and development, preventing illness through vaccinations and regular check-ups and managing both acute and chronic childhood conditions. 
-        With a child-friendly environment and experienced paediatrician, we strive to ensure that every child feels comfortable and cared for, while supporting parents with guidance at every stage of their child’s journey.
-      </p>
-
-      <div class="footer-social">
-        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
-        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-        <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
-      </div>
-    </section>
-
-    <!-- Column 2: Address -->
-    <section class="footer-col">
-      <h3 class="footer-title">Address</h3>
-      <div class="footer-divider"></div>
-
-      <div class="footer-line">
-        <i class="fa-solid fa-location-dot"></i>
-        <p>Near J.K. hotel, M.G. Road, Aurangabad, (Bihar)</p>
-      </div>
-
-      <div class="footer-line">
-        <i class="fa-solid fa-phone"></i>
-        <a href="tel:+918261900542">+91 85950  25306</a>
-      </div>
-
-      <div class="footer-line">
-        <i class="fa-solid fa-envelope"></i>
-        <a href="mailto:drkale@gmail.com">Kishoradhikachildcare@gmail.com</a>
-      </div>
-    </section>
-
-    <!-- Column 3: How to reach + map -->
-    <section class="footer-col">
-      <h3 class="footer-title">How To Reach</h3>
-      <div class="footer-divider"></div>
-      <div class="map-wrap">
-        <!-- Replace the src with your Google Map embed -->
-        <iframe
-          title="Clinic Map"
-          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d927559.1952151519!2d83.15255577812502!3d24.751652100000005!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x398cfd0052422e95%3A0xcdfdc0e8412ca574!2z4KSV4KS_4KS24KWL4KSw4KS-4KSn4KS_4KSV4KS-IOCkmuCkvuCkh-CksuCljeCkoSDgpJXgpYfgpK_gpLAg4KSV4KWN4KSy4KS_4KSo4KS_4KSVICjgpKHgpYkg4KSo4KWC4KSk4KSoIOCktuCksOCljeCkruCkvik!5e0!3m2!1sen!2sin!4v1759227292114!5m2!1sen!2sin" width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
-        </iframe>
-      </div>
-    </section>
-  </div>
-
-  <!-- Clinic time row -->
-  <div class="footer-hours">
-    <div class="container hours-grid">
-      <div class="hour"><i class="fa-regular fa-clock"></i> Monday · 9:30 AM–2:30 PM, 6:30–10 PM</div>
-      <div class="hour"><i class="fa-regular fa-clock"></i> Tuesday · 9 AM–2:30 PM, 6:30–10 PM</div>
-      <div class="hour"><i class="fa-regular fa-clock"></i> Wednesday · 9 AM–2:30 PM, 6:30–9:40 PM</div>
-      <div class="hour"><i class="fa-regular fa-clock"></i> Thursday · 9 AM–2:30 PM, 6:30–10 PM</div>
-      <div class="hour"><i class="fa-regular fa-clock"></i> Friday · 9 AM–2:30 PM, 6:30–10 PM</div>
-      <div class="hour"><i class="fa-regular fa-clock"></i> Saturday · 9 AM–2:30 PM, 6:30–10 PM</div>
-      <div class="hour"><i class="fa-regular fa-clock"></i> Sunday · 10:30 AM–1:30 PM, 7–9 PM</div>
-    </div>
-  </div>
-
-  <!-- Copyright bar -->
-  <div class="footer-bottom">
-    <div class="container bottom-row">
-      <div>Copyright © <span id="yr1"></span>–<span id="yr2"></span>Kishoradhikachildcare</div>
-      <a href="privacy.html">Privacy Policy</a>
-    </div>
-  </div>
-</footer>
-
-<script>
-  // auto year range like “2025–26”
-  const d = new Date(), y = d.getFullYear();
-  document.getElementById('yr1').textContent = y;
-  document.getElementById('yr2').textContent = String((y + 1) % 100).padStart(2,'0');
-</script>
-
-
-
-<!-- Footer ends -->

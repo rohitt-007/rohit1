@@ -26,7 +26,7 @@ document.addEventListener('DOMContentLoaded', () => {
         // reset when scrolled half (because we doubled content)
         const resetAt = track.scrollWidth / 2;
         if (Math.abs(x) >= resetAt) x += resetAt;
-        track.style.transform = `translateX(${x * -1}px)`;
+        track.style.transform = `translateX(${x}px)`;
       }
       raf = requestAnimationFrame(step);
     };
